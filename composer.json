@@ -35,7 +35,10 @@
                 "name": "fas fa-route",
                 "backgroundColor": "#b45309",
                 "color": "#ffffff"
-            }
+            },
+            "optional-dependencies": [
+                "ernestdefoe/importer"
+            ]
         },
         "flarum-cli": {
             "modules": {
