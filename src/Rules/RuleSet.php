@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Detour\Rules;
+namespace ErnestDefoe\Detour\Rules;
 
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Redirect;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Psr\Log\LoggerInterface;
 use Throwable;

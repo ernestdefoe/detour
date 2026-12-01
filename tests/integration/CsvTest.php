@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Detour\Tests\integration;
+namespace ErnestDefoe\Detour\Tests\integration;
 
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Redirect;
 use PHPUnit\Framework\Attributes\Test;
 
 class CsvTest extends DetourTestCase

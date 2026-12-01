@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Rules\Presets;
-use Ernestdefoe\Detour\Rules\RuleSet;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Rules\Presets;
+use ErnestDefoe\Detour\Rules\RuleSet;
 use Flarum\Foundation\ValidationException;
 use Illuminate\Database\ConnectionInterface;
 use Laminas\Diactoros\Response\JsonResponse;

@@ -51,12 +51,13 @@
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Detour\\": "src/"
-        }
+            "ErnestDefoe\\Detour\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Detour\\Tests\\": "tests/"
+            "ErnestDefoe\\Detour\\Tests\\": "tests/"
         }
     },
     "require-dev": {

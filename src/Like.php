@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour;
+namespace ErnestDefoe\Detour;
 
 /**
  * A case-insensitive "contains" that behaves the same on every database:

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Detour\Rules;
+namespace ErnestDefoe\Detour\Rules;
 
-use Ernestdefoe\Detour\Url;
+use ErnestDefoe\Detour\Url;
 
 /**
  * Finds the rule for an address: exact first (with its query, then without),

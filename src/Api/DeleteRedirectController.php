@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Redirect;
 use Laminas\Diactoros\Response\EmptyResponse;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;

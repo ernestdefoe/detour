@@ -1,10 +1,10 @@
 <?php
 
-use Ernestdefoe\Detour\Api;
-use Ernestdefoe\Detour\Http\Detour;
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Rules\RuleSet;
-use Ernestdefoe\Detour\Settings;
+use ErnestDefoe\Detour\Api;
+use ErnestDefoe\Detour\Http\Detour;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Rules\RuleSet;
+use ErnestDefoe\Detour\Settings;
 use Flarum\Extend;
 
 $settings = new Extend\Settings();
@@ -36,7 +36,7 @@ return [
         ->listen('eloquent.deleted: '.Redirect::class, fn () => resolve(RuleSet::class)->flush()),
 
     (new Extend\ServiceProvider())
-        ->register(Ernestdefoe\Detour\Provider::class),
+        ->register(ErnestDefoe\Detour\Provider::class),
 
     (new Extend\Routes('api'))
         ->get('/detour/redirects', 'detour.redirects', Api\ListRedirectsController::class)

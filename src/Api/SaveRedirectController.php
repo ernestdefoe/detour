@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Rules\Validator;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Rules\Validator;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;

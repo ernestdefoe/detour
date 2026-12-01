@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\Detour\Http;
+namespace ErnestDefoe\Detour\Http;
 
 use Carbon\Carbon;
-use Ernestdefoe\Detour\Log\Recorder;
-use Ernestdefoe\Detour\Rules\Hit;
-use Ernestdefoe\Detour\Rules\Matcher;
-use Ernestdefoe\Detour\Rules\RuleSet;
-use Ernestdefoe\Detour\Settings;
-use Ernestdefoe\Detour\Url;
+use ErnestDefoe\Detour\Log\Recorder;
+use ErnestDefoe\Detour\Rules\Hit;
+use ErnestDefoe\Detour\Rules\Matcher;
+use ErnestDefoe\Detour\Rules\RuleSet;
+use ErnestDefoe\Detour\Settings;
+use ErnestDefoe\Detour\Url;
 use Flarum\Foundation\ErrorHandling\Registry;
 use Flarum\Http\UrlGenerator;
 use Flarum\Settings\SettingsRepositoryInterface;

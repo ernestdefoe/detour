@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Rules\RuleSet;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Rules\RuleSet;
 use Illuminate\Database\ConnectionInterface;
 use Laminas\Diactoros\Response\EmptyResponse;
 use Psr\Http\Message\ResponseInterface;

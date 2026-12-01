@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Detour\Log;
+namespace ErnestDefoe\Detour\Log;
 
 use Carbon\Carbon;
-use Ernestdefoe\Detour\Settings;
-use Ernestdefoe\Detour\Url;
+use ErnestDefoe\Detour\Settings;
+use ErnestDefoe\Detour\Url;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Database\QueryException;

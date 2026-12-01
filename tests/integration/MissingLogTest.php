@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Detour\Tests\integration;
+namespace ErnestDefoe\Detour\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Detour\Log\Missing;
-use Ernestdefoe\Detour\Log\Recorder;
+use ErnestDefoe\Detour\Log\Missing;
+use ErnestDefoe\Detour\Log\Recorder;
 use PHPUnit\Framework\Attributes\Test;
 
 class MissingLogTest extends DetourTestCase

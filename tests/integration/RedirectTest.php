@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour\Tests\integration;
+namespace ErnestDefoe\Detour\Tests\integration;
 
 use PHPUnit\Framework\Attributes\Test;
 

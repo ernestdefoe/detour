@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour;
+namespace ErnestDefoe\Detour;
 
 /**
  * How addresses are compared and built.

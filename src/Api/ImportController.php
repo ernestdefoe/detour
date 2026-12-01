@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Csv;
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Rules\Presets;
-use Ernestdefoe\Detour\Rules\RuleSet;
-use Ernestdefoe\Detour\Rules\Validator;
+use ErnestDefoe\Detour\Csv;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Rules\Presets;
+use ErnestDefoe\Detour\Rules\RuleSet;
+use ErnestDefoe\Detour\Rules\Validator;
 use Flarum\Foundation\ValidationException;
 use Illuminate\Database\ConnectionInterface;
 use Laminas\Diactoros\Response\JsonResponse;

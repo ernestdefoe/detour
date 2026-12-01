@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour\Rules;
+namespace ErnestDefoe\Detour\Rules;
 
 use Flarum\Extension\ExtensionManager;
 use Flarum\Http\SlugManager;

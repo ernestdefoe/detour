@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Detour\Tests\integration;
+namespace ErnestDefoe\Detour\Tests\integration;
 
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Rules\Compiler;
-use Ernestdefoe\Detour\Url;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Rules\Compiler;
+use ErnestDefoe\Detour\Url;
 use PHPUnit\Framework\Attributes\Test;
 
 /** One test per defect the pre-release adversarial review found; each fails on the code before its fix. */

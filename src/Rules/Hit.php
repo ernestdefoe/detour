@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour\Rules;
+namespace ErnestDefoe\Detour\Rules;
 
 /** A rule that matched, and where it sends the visitor (null for 410). */
 final class Hit

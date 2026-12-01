@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Like;
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Like;
+use ErnestDefoe\Detour\Redirect;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;

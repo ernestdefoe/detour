@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour;
+namespace ErnestDefoe\Detour;
 
 /** Reading and writing the redirect CSV. */
 final class Csv

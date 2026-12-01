@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour\Rules;
+namespace ErnestDefoe\Detour\Rules;
 
 /**
  * What old forum addresses looked like, per platform, as lookup rules.

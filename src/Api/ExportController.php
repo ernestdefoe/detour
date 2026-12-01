@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Csv;
-use Ernestdefoe\Detour\Log\Missing;
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Csv;
+use ErnestDefoe\Detour\Log\Missing;
+use ErnestDefoe\Detour\Redirect;
 use Laminas\Diactoros\Response\TextResponse;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;

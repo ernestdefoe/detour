@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Detour\Http;
+namespace ErnestDefoe\Detour\Http;
 
-use Ernestdefoe\Detour\Like;
-use Ernestdefoe\Detour\Settings;
-use Ernestdefoe\Detour\Url;
+use ErnestDefoe\Detour\Like;
+use ErnestDefoe\Detour\Settings;
+use ErnestDefoe\Detour\Url;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\UrlGenerator;
 use Flarum\Locale\LocaleManager;

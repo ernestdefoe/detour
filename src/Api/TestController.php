@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Rules\Matcher;
-use Ernestdefoe\Detour\Rules\RuleSet;
-use Ernestdefoe\Detour\Url;
+use ErnestDefoe\Detour\Rules\Matcher;
+use ErnestDefoe\Detour\Rules\RuleSet;
+use ErnestDefoe\Detour\Url;
 use Flarum\Http\UrlGenerator;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;

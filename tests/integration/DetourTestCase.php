@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Detour\Tests\integration;
+namespace ErnestDefoe\Detour\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Redirect;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;

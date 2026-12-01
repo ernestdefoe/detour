@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour\Tests\integration;
+namespace ErnestDefoe\Detour\Tests\integration;
 
 use PHPUnit\Framework\Attributes\Test;
 
@@ -77,7 +77,7 @@ class PageTest extends DetourTestCase
         $this->get('/warm-up');
         $db = $this->database();
 
-        for ($i = 0; $i < \Ernestdefoe\Detour\Http\NotFoundPage::SEARCHES_PER_MINUTE + 10; $i++) {
+        for ($i = 0; $i < \ErnestDefoe\Detour\Http\NotFoundPage::SEARCHES_PER_MINUTE + 10; $i++) {
             $db->flushQueryLog();
             $db->enableQueryLog();
             $this->get('/garden-'.str_repeat('x', 3).chr(97 + $i % 26).chr(97 + intdiv($i, 26)));
@@ -86,7 +86,7 @@ class PageTest extends DetourTestCase
         }
 
         // The warm-up spent one; the minute may roll over mid-test, which only allows more.
-        $this->assertGreaterThanOrEqual(\Ernestdefoe\Detour\Http\NotFoundPage::SEARCHES_PER_MINUTE - 1, count(array_filter($searched)));
+        $this->assertGreaterThanOrEqual(\ErnestDefoe\Detour\Http\NotFoundPage::SEARCHES_PER_MINUTE - 1, count(array_filter($searched)));
         $this->assertLessThan(count($searched), count(array_filter($searched)));
     }
 }

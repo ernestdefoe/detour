@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Detour\Tests\integration;
+namespace ErnestDefoe\Detour\Tests\integration;
 
-use Ernestdefoe\Detour\Log\Missing;
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Log\Missing;
+use ErnestDefoe\Detour\Redirect;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
 

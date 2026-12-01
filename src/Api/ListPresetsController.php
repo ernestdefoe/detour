@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Rules\Presets;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Rules\Presets;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Database\ConnectionInterface;
 use Laminas\Diactoros\Response\JsonResponse;

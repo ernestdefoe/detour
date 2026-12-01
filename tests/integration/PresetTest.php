@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Detour\Tests\integration;
+namespace ErnestDefoe\Detour\Tests\integration;
 
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Redirect;
 use PHPUnit\Framework\Attributes\Test;
 
 class PresetTest extends DetourTestCase
@@ -43,7 +43,7 @@ class PresetTest extends DetourTestCase
     {
         $this->api('POST', '/presets', ['platform' => 'xenforo']);
         $this->api('POST', '/presets', ['platform' => 'xenforo']);
-        $this->assertSame(count(\Ernestdefoe\Detour\Rules\Presets::for('xenforo')), Redirect::query()->where('preset', 'xenforo')->count());
+        $this->assertSame(count(\ErnestDefoe\Detour\Rules\Presets::for('xenforo')), Redirect::query()->where('preset', 'xenforo')->count());
 
         $this->api('POST', '/presets', ['platform' => 'xenforo', 'remove' => true]);
         $this->assertSame(0, Redirect::query()->count());
@@ -98,12 +98,12 @@ class PresetTest extends DetourTestCase
     #[Test]
     public function every_preset_example_matches_its_own_rule(): void
     {
-        foreach (\Ernestdefoe\Detour\Rules\Presets::all() as $platform => $rules) {
+        foreach (\ErnestDefoe\Detour\Rules\Presets::all() as $platform => $rules) {
             foreach ($rules as [$lookup, $pattern, $example]) {
-                $compiled = \Ernestdefoe\Detour\Rules\Compiler::pattern($pattern);
+                $compiled = \ErnestDefoe\Detour\Rules\Compiler::pattern($pattern);
                 $this->assertNotNull($compiled, "$platform $pattern");
                 [$p, $q] = array_pad(explode('?', $example, 2), 2, '');
-                $this->assertSame(1, preg_match($compiled, \Ernestdefoe\Detour\Url::subject($p, $q)), "$platform: $example");
+                $this->assertSame(1, preg_match($compiled, \ErnestDefoe\Detour\Url::subject($p, $q)), "$platform: $example");
                 $this->assertSame(0, preg_match($compiled, '/'), "$platform: $pattern matches the home page");
             }
         }

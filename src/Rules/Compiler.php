@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Detour\Rules;
+namespace ErnestDefoe\Detour\Rules;
 
-use Ernestdefoe\Detour\Url;
+use ErnestDefoe\Detour\Url;
 
 /**
  * Turns rule rows into the plain array the middleware matches against, which

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Detour\Rules;
+namespace ErnestDefoe\Detour\Rules;
 
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Url;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Url;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\UrlGenerator;
 use Illuminate\Database\ConnectionInterface;

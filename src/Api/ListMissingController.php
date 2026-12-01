@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Detour\Api;
+namespace ErnestDefoe\Detour\Api;
 
-use Ernestdefoe\Detour\Like;
-use Ernestdefoe\Detour\Log\Missing;
-use Ernestdefoe\Detour\Rules\Matcher;
-use Ernestdefoe\Detour\Rules\RuleSet;
+use ErnestDefoe\Detour\Like;
+use ErnestDefoe\Detour\Log\Missing;
+use ErnestDefoe\Detour\Rules\Matcher;
+use ErnestDefoe\Detour\Rules\RuleSet;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;

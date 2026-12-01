@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Detour;
+namespace ErnestDefoe\Detour;
 
 final class Settings
 {
