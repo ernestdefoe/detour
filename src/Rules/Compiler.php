@@ -116,6 +116,7 @@ final class Compiler
         $pattern = '~'.$escaped.'~iu';
 
         set_error_handler(fn () => true);
+
         try {
             $ok = preg_match($pattern, '') !== false;
         } finally {
