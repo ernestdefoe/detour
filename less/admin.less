@@ -8,22 +8,22 @@
 .DetourEmpty { color: var(--muted-color); padding: 20px 0; }
 
 .DetourTable { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
-.DetourTable th { text-align: left; font-weight: 600; font-size: 12px; text-transform: uppercase; color: var(--muted-color); padding: 6px 8px; }
+.DetourTable th { text-align: start; font-weight: 600; font-size: 12px; text-transform: uppercase; color: var(--muted-color); padding: 6px 8px; }
 .DetourTable td { padding: 10px 8px; border-top: 1px solid var(--control-bg); vertical-align: top; }
 .DetourRow--off td { opacity: .5; }
 .DetourRow--dragging td { background: var(--control-bg); }
 .DetourRow[draggable="true"] { cursor: grab; }
-.DetourRow-grip { color: var(--muted-color); margin-right: 6px; }
+.DetourRow-grip { color: var(--muted-color); margin-inline-end: 6px; }
 .DetourRow-type { white-space: nowrap; }
 .DetourRow-note, .DetourRow-when { font-size: 12px; color: var(--muted-color); }
 .DetourRow-hits { white-space: nowrap; }
-.DetourRow-actions { white-space: nowrap; text-align: right; }
-.DetourRow-ext { margin-left: 6px; color: var(--muted-color); }
+.DetourRow-actions { white-space: nowrap; text-align: end; }
+.DetourRow-ext { margin-inline-start: 6px; color: var(--muted-color); }
 .DetourRow-referrers { font-size: 12px; margin-top: 4px; }
-.DetourRow-referrers ul { margin: 4px 0 0; padding-left: 16px; }
+.DetourRow-referrers ul { margin: 4px 0 0; padding-inline-start: 16px; }
 .DetourStatus { font-weight: 600; font-size: 12px; padding: 1px 6px; border-radius: 4px; background: var(--control-bg); }
 
-.DetourBadge { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 10px; margin: 0 4px 2px 0; background: var(--control-bg); color: var(--control-color); }
+.DetourBadge { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 10px; margin-block: 0 2px; margin-inline: 0 4px; background: var(--control-bg); color: var(--control-color); }
 .DetourBadge--regex { background: #ede9fe; color: #5b21b6; }
 .DetourBadge--prefix { background: #e0f2fe; color: #075985; }
 .DetourBadge--missing { background: #fef3c7; color: #92400e; }
@@ -40,7 +40,7 @@
 .DetourPreset--on { border-color: #86efac; }
 .DetourPreset-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .DetourPreset-head h4 { margin: 0; }
-.DetourPreset-rules { padding-left: 16px; margin: 6px 0 0; font-size: 12px; }
+.DetourPreset-rules { padding-inline-start: 16px; margin: 6px 0 0; font-size: 12px; }
 .DetourPreset-actions { display: flex; gap: 8px; }
 
 .DetourServerCheck-results { list-style: none; padding: 0; }
@@ -48,13 +48,13 @@
 .DetourServerCheck-results .is-blocked { color: #b91c1c; }
 .DetourServerCheck pre, .DetourExample { background: var(--control-bg); padding: 10px 12px; border-radius: var(--border-radius); white-space: pre-wrap; }
 .DetourImport-text { margin: 10px 0; }
-.DetourImport-result ul { padding-left: 18px; }
+.DetourImport-result ul { padding-inline-start: 18px; }
 
 @media (max-width: 767px) {
   .DetourTable thead { display: none; }
   .DetourTable tr { display: block; border-top: 1px solid var(--control-bg); padding: 8px 0; }
   .DetourTable td { display: block; border: 0; padding: 2px 0; }
-  .DetourRow-actions { text-align: left; }
+  .DetourRow-actions { text-align: start; }
   .DetourTable td[data-label]::before { content: attr(data-label) ": "; color: var(--muted-color); font-size: 12px; }
 }
 .DetourWarning { margin: 12px 0; }
